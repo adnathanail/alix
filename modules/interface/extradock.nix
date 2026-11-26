@@ -15,14 +15,14 @@
 # sandboxed build's PATH, hence the absolute `/usr/bin/hdiutil`.
 { pkgs, lib, ... }:
 let
-  version = "5.2.5";
+  version = "5.2.7";
   extradock = pkgs.stdenvNoCC.mkDerivation {
     pname = "extradock";
     inherit version;
     src = pkgs.fetchurl {
       name = "ExtraDock-${version}.dmg";
       url = "https://github.com/AppitStudio/extra-dock5-updates/releases/download/v${version}/ExtraDock.dmg";
-      hash = "sha256-DBIckqsh2hv76vDc3gvD/6Frma/H0oRTnNkg+2qfbTU=";
+      hash = "sha256-WO6DMfc6YiGOXfCwPsVBb6WFDOojGcH1oizXRA1rhFU=";
     };
     dontUnpack = true;
     installPhase = ''
