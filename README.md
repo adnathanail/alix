@@ -92,7 +92,6 @@ macOS settings (`modules/core/macos.nix`)
 - Rex Beta (direct-download package with update checks off, Nix-managed `~/.config/rex/init.lua` (⌘N unbound; ⌘B or "Open GitButler Here" in the command palette opens the GitButler app on the focused pane's directory; ⌘O or "Open Repository in VS Code" opens the root of its git repository in VS Code; ⌘G or "Browse Repositories" opens a new tab running `cg browse`), a `rex` CLI wrapper that runs the CLI the app installs, Rex's agent skill and `SessionStart` hook for Claude Code (both accounts), download location in nix-private; if the DMG isn't in the Nix store, the rebuild fails with the command to add it; see `modules/apps/rex.nix`)
 - Raindrop.io
 - DeepL (translator)
-- DockFlow (Dock preset switcher)
 - Pika (colour picker with contrast checking)
 - Zotero (reference manager; Safari connector is bundled in the app)
 - Affinity (Canva's unified Designer / Photo / Publisher app)
