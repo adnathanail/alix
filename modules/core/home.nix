@@ -6,6 +6,12 @@
     shellAliases = {
       ns = "nix-switch";
     };
+    sessionVariables = {
+      # Rex supports OSC 8 hyperlinks, but tools that detect support from
+      # TERM_PROGRAM (such as Claude Code) don't know it, and print each
+      # link's full address after its text instead.
+      FORCE_HYPERLINK = "1";
+    };
   };
 
   programs.git = {
